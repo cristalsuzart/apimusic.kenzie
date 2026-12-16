@@ -1,6 +1,6 @@
 import { applyInputRangeStyle } from "./inputRange.js";
 import { initThemeToggle } from "./theme.js";
-import { albumList } from "./albumsDatabase.js";
+import { fetchAlbums } from "./api.js";
 
 function createAlbumCard({ title, genre, band, price, img }) {
   const card = document.createElement("li");
@@ -29,7 +29,7 @@ function renderAlbums(albums) {
   });
 }
 
-function applyPriceFilter() {
+function applyPriceFilter(albumList) {
   const priceRange = document.querySelector("#price-range");
   const priceValueDisplay = document.querySelector("#price-filter-value");
 
@@ -47,10 +47,12 @@ function applyPriceFilter() {
   updateAlbumsByPrice();
 }
 
-function routine() {
+async function routine() {
   applyInputRangeStyle();
   initThemeToggle();
-  applyPriceFilter();
+
+  const albumList = await fetchAlbums();
+  applyPriceFilter(albumList);
 }
 
 routine();
