@@ -19,6 +19,18 @@
   --font-family: "Inter", Arial, sans-serif;
 }
 
+/* Dark Mode: inverte a escala de cinzas */
+[data-theme="dark"] {
+  --gray-1: #fdfeff;
+  --gray-2: #f8f9fa;
+  --gray-3: #f1f3f5;
+  --gray-4: #dee2e6;
+  --gray-5: #ced4da;
+  --gray-6: #2b2f33;
+  --gray-7: #212529;
+  --gray-8: #15171a;
+}
+
 body {
   font-family: var(--font-family);
   background-color: var(--gray-8);

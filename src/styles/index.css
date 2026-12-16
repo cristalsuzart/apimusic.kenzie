@@ -3,3 +3,10 @@
 body {
   padding-top: var(--header-height);
 }
+
+body,
+.header,
+.album-card,
+.genre-filter__button {
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}

@@ -52,3 +52,7 @@
 .header__theme-toggle:hover {
   background-color: var(--gray-6);
 }
+
+.header__theme-toggle--dark {
+  background-image: url("../assets/icons/sun-icon.svg");
+}

@@ -1,4 +1,5 @@
 import { applyInputRangeStyle } from "./inputRange.js";
+import { initThemeToggle } from "./theme.js";
 import { albumList } from "./albumsDatabase.js";
 
 function createAlbumCard({ title, genre, band, price, img }) {
@@ -28,9 +29,28 @@ function renderAlbums(albums) {
   });
 }
 
+function applyPriceFilter() {
+  const priceRange = document.querySelector("#price-range");
+  const priceValueDisplay = document.querySelector("#price-filter-value");
+
+  const updateAlbumsByPrice = () => {
+    const maxPrice = Number(priceRange.value);
+    priceValueDisplay.textContent = `R$ ${maxPrice}`;
+
+    const filteredAlbums = albumList.filter(
+      (album) => Number(album.price) <= maxPrice
+    );
+    renderAlbums(filteredAlbums);
+  };
+
+  priceRange.addEventListener("input", updateAlbumsByPrice);
+  updateAlbumsByPrice();
+}
+
 function routine() {
   applyInputRangeStyle();
-  renderAlbums(albumList);
+  initThemeToggle();
+  applyPriceFilter();
 }
 
 routine();
