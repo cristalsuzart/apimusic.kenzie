@@ -4,28 +4,123 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Open Music</title>
+
+    <!-- ESTILOS -->
+    <link rel="stylesheet" href="./src/styles/reset.css" />
+    <link rel="stylesheet" href="./src/styles/globalStyles.css" />
+    <link rel="stylesheet" href="./src/styles/header.css" />
+    <link rel="stylesheet" href="./src/styles/genres.css" />
+    <link rel="stylesheet" href="./src/styles/price-range.css" />
+    <link rel="stylesheet" href="./src/styles/albums.css" />
+    <link rel="stylesheet" href="./src/styles/index.css" />
+
+    <!-- SCRIPTS -->
+    <script type="module" src="./src/scripts/index.js" defer></script>
   </head>
   <body>
     <!-- CABEÇALHO -->
-    <header>
-      <!-- DESENVOLVA AQUI OS ELEMENTOS DO CABEÇALHO -->
+    <header class="header">
+      <h1 class="header__logo">
+        <span class="header__logo-mark">o</span>pen
+        <span class="header__logo-mark header__logo-mark--brand">m</span>usic
+      </h1>
+      <button
+        class="header__theme-toggle"
+        type="button"
+        aria-label="Alternar tema"
+      ></button>
     </header>
 
     <!-- CONTEÚDO PRINCIPAL -->
     <main>
       <!-- SEÇÃO DE FILTRO POR GENERO -->
-      <section>
-        <!-- DESENVOLVA AQUI OS ELEMENTOS DA SEÇÃO -->
+      <section class="genre-filter">
+        <h2 class="genre-filter__title">Gênero Musical</h2>
+        <ul class="genre-filter__list">
+          <li><button class="genre-filter__button" type="button" data-genre="todos">Todos</button></li>
+          <li><button class="genre-filter__button" type="button" data-genre="pop">Pop</button></li>
+          <li><button class="genre-filter__button" type="button" data-genre="mpb">MPB</button></li>
+          <li><button class="genre-filter__button" type="button" data-genre="forro">Forró</button></li>
+          <li><button class="genre-filter__button" type="button" data-genre="samba">Samba</button></li>
+          <li><button class="genre-filter__button" type="button" data-genre="baiao">Baião</button></li>
+          <li><button class="genre-filter__button" type="button" data-genre="rap">Rap</button></li>
+          <li><button class="genre-filter__button" type="button" data-genre="hip-hop">Hip-Hop</button></li>
+        </ul>
       </section>
 
       <!-- SEÇÃO DE FILTRO POR PREÇO -->
-      <section>
-        <!-- DESENVOLVA AQUI OS ELEMENTOS DA SEÇÃO -->
+      <section class="price-filter">
+        <label class="price-filter__label" for="price-range">Definir Preço</label>
+        <span class="price-filter__value">Até <strong id="price-filter-value">R$ 100</strong></span>
+        <input
+          class="price-filter__input"
+          id="price-range"
+          type="range"
+          min="0"
+          max="200"
+          value="100"
+        />
       </section>
 
       <!-- SEÇÃO DE ALBUNS -->
-      <section>
-        <!-- DESENVOLVA AQUI OS ELEMENTOS DA SEÇÃO -->
+      <section class="albums">
+        <h2 class="albums__title">Albuns Encontrados</h2>
+        <ul class="albums__list">
+          <li class="album-card">
+            <img class="album-card__cover" src="./src/assets/imgs/cover-1.jpg" alt="Capa do álbum Acabou o Chorare" />
+            <h3 class="album-card__title">Acabou o Chorare</h3>
+            <p class="album-card__details"><span>Novos Baianos</span><span>MPB</span></p>
+            <div class="album-card__footer">
+              <span class="album-card__price">R$ 137,91</span>
+              <button class="album-card__buy" type="button">Comprar</button>
+            </div>
+          </li>
+          <li class="album-card">
+            <img class="album-card__cover" src="./src/assets/imgs/cover-2.jpg" alt="Capa do álbum The Wall" />
+            <h3 class="album-card__title">The Wall</h3>
+            <p class="album-card__details"><span>Pink Floyd</span><span>Rock</span></p>
+            <div class="album-card__footer">
+              <span class="album-card__price">R$ 123,56</span>
+              <button class="album-card__buy" type="button">Comprar</button>
+            </div>
+          </li>
+          <li class="album-card">
+            <img class="album-card__cover" src="./src/assets/imgs/cover-3.jpg" alt="Capa do álbum To Pimp a Butterfly" />
+            <h3 class="album-card__title">To Pimp a Butterfly</h3>
+            <p class="album-card__details"><span>Kendrick Lamar</span><span>Rap</span></p>
+            <div class="album-card__footer">
+              <span class="album-card__price">R$ 102,66</span>
+              <button class="album-card__buy" type="button">Comprar</button>
+            </div>
+          </li>
+          <li class="album-card">
+            <img class="album-card__cover" src="./src/assets/imgs/cover-2.jpg" alt="Capa do álbum The Wall" />
+            <h3 class="album-card__title">The Wall</h3>
+            <p class="album-card__details"><span>Pink Floyd</span><span>Rock</span></p>
+            <div class="album-card__footer">
+              <span class="album-card__price">R$ 123,56</span>
+              <button class="album-card__buy" type="button">Comprar</button>
+            </div>
+          </li>
+          <li class="album-card">
+            <img class="album-card__cover" src="./src/assets/imgs/cover-1.jpg" alt="Capa do álbum Acabou o Chorare" />
+            <h3 class="album-card__title">Acabou o Chorare</h3>
+            <p class="album-card__details"><span>Novos Baianos</span><span>MPB</span></p>
+            <div class="album-card__footer">
+              <span class="album-card__price">R$ 137,91</span>
+              <button class="album-card__buy" type="button">Comprar</button>
+            </div>
+          </li>
+          <li class="album-card">
+            <img class="album-card__cover" src="./src/assets/imgs/cover-3.jpg" alt="Capa do álbum To Pimp a Butterfly" />
+            <h3 class="album-card__title">To Pimp a Butterfly</h3>
+            <p class="album-card__details"><span>Kendrick Lamar</span><span>Rap</span></p>
+            <div class="album-card__footer">
+              <span class="album-card__price">R$ 102,66</span>
+              <button class="album-card__buy" type="button">Comprar</button>
+            </div>
+          </li>
+        </ul>
       </section>
     </main>
   </body>
