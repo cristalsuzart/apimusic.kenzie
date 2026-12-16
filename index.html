@@ -20,15 +20,17 @@
   <body>
     <!-- CABEÇALHO -->
     <header class="header">
-      <h1 class="header__logo">
-        <span class="header__logo-mark">o</span>pen
-        <span class="header__logo-mark header__logo-mark--brand">m</span>usic
-      </h1>
-      <button
-        class="header__theme-toggle"
-        type="button"
-        aria-label="Alternar tema"
-      ></button>
+      <div class="header__inner">
+        <h1 class="header__logo">
+          <span class="header__logo-mark">o</span>pen
+          <span class="header__logo-mark header__logo-mark--brand">m</span>usic
+        </h1>
+        <button
+          class="header__theme-toggle"
+          type="button"
+          aria-label="Alternar tema"
+        ></button>
+      </div>
     </header>
 
     <!-- CONTEÚDO PRINCIPAL -->
@@ -37,7 +39,7 @@
       <section class="genre-filter">
         <h2 class="genre-filter__title">Gênero Musical</h2>
         <ul class="genre-filter__list">
-          <li><button class="genre-filter__button" type="button" data-genre="todos">Todos</button></li>
+          <li><button class="genre-filter__button is-active" type="button" data-genre="todos">Todos</button></li>
           <li><button class="genre-filter__button" type="button" data-genre="pop">Pop</button></li>
           <li><button class="genre-filter__button" type="button" data-genre="mpb">MPB</button></li>
           <li><button class="genre-filter__button" type="button" data-genre="forro">Forró</button></li>

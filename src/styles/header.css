@@ -1,11 +1,27 @@
 /* Estilização do Cabeçalho */
 
+:root {
+  --header-height: 88px;
+}
+
 .header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: var(--gray-8);
+  border-bottom: 2px solid var(--brand-1);
+  z-index: 10;
+}
+
+.header__inner {
+  max-width: 1024px;
+  margin: 0 auto;
+  height: var(--header-height);
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 24px 0;
-  border-bottom: 2px solid var(--brand-1);
+  padding: 0 16px;
 }
 
 .header__logo {
@@ -31,4 +47,8 @@
   background-repeat: no-repeat;
   background-position: center;
   background-size: 18px;
+}
+
+.header__theme-toggle:hover {
+  background-color: var(--gray-6);
 }

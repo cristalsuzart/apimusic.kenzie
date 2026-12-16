@@ -1,1 +1,51 @@
 /* Estilização do Filtro de Preço */
+
+.price-filter {
+  padding-top: 32px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 16px;
+}
+
+.price-filter__label {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.price-filter__value {
+  font-size: 14px;
+}
+
+.price-filter__value strong {
+  color: var(--brand-1);
+}
+
+.price-filter__input {
+  width: 100%;
+  flex-basis: 100%;
+}
+
+/* Selecionando o elemento input range */
+#price-range {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+  width: 100%;
+  outline: none;
+  background-color: var(--brand-1);
+  border-radius: 0.5rem;
+  height: 0.5rem;
+}
+
+#price-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 30px;
+  width: 30px;
+  background-color: #fff;
+  border-radius: 50%;
+  border: 0.5rem solid var(--brand-1);
+}

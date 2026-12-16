@@ -1,1 +1,5 @@
 /* Estilizações Gerais da Página */
+
+body {
+  padding-top: var(--header-height);
+}
